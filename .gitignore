@@ -1,0 +1,18 @@
+# macOS system files
+.DS_Store
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*~
+
+# VS Code settings
+.vscode/
+
+# Swap files
+*.swp
+
+# Node modules (if any JS dependencies in future)
+node_modules/
